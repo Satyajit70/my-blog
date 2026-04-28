@@ -1,0 +1,15 @@
+blog page
+farewall allowed for mobile device:
+netsh advfirewall firewall add rule name="Nextjs3000" dir=in action=allow protocol=TCP localport=3000
+
+
+
+How to Delete the Rule Later
+When you no longer need it, run this to remove it:
+
+powershell
+netsh advfirewall firewall delete rule name="Nextjs3000"
+Or find it in Windows Defender Firewall → Inbound Rules → "Nextjs3000" → Delete.
+
+
+vhttp://127.0.0.1:4040
